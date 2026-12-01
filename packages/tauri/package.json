@@ -54,15 +54,15 @@
     "@tauri-apps/api": "^2.12.5",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/shelljs": "^0.10.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "react": "^19.3.1",
-    "rollup": "^4.68.8",
+    "rollup": "^4.68.9",
     "shelljs": "^0.10.0",
     "shx": "^0.4.0",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "files": [
     "dist/*",

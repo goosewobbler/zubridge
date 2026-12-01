@@ -65,7 +65,7 @@
     "state-management"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@releasekit/release": "^0.47.1",
     "@types/semver": "^7.8.0",
     "@types/shelljs": "^0.10.0",
