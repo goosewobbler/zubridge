@@ -21,7 +21,7 @@
   "dependencies": {
     "@zubridge/electron": "workspace:*",
     "clsx": "^2.1.1",
-    "immer": "^11.2.10",
+    "immer": "^11.2.13",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "scheduler": "^0.28.0",
@@ -43,7 +43,7 @@
     "@zubridge/types": "workspace:*",
     "autoprefixer": "^10.7.0",
     "cross-env": "^10.1.0",
-    "electron": "45.4.1",
+    "electron": "45.5.0",
     "electron-builder": "^26.18.0",
     "electron-vite": "6.0.0",
     "is-ci": "^4.1.0",
