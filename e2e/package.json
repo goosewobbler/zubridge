@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "26.6.6",
+    "@types/node": "24.19.4",
     "@types/ws": "^8.18.2",
     "@wdio/cli": "^10.2.0",
     "@wdio/electron-service": "next",
@@ -43,7 +43,7 @@
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.9.3",
     "webdriverio": "10.2.0",
-    "ws": "^8.23.0",
+    "ws": "^8.23.1",
     "xvfb-maybe": "^0.2.1"
   }
 }
