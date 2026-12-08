@@ -33,10 +33,10 @@
   "devDependencies": {
     "@tauri-apps/cli": "^2.12.6",
     "@types/mocha": "^10.0.10",
-    "@types/node": "26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "@wdio/cli": "10.2.0",
     "@wdio/globals": "10.2.0",
     "@wdio/local-runner": "10.2.0",
@@ -48,6 +48,6 @@
     "cross-env": "^10.1.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }

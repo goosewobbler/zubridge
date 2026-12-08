@@ -65,14 +65,14 @@
     "state-management"
   ],
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@releasekit/release": "^0.47.1",
+    "@biomejs/biome": "^2.6.10",
+    "@releasekit/release": "^0.48.0",
     "@types/semver": "^7.8.0",
     "@types/shelljs": "^0.10.0",
     "@wdio/logger": "^10.2.0",
     "cross-env": "^10.1.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "semver": "^7.8.6",
     "shelljs": "^0.10.0",
     "shx": "^0.4.0",
