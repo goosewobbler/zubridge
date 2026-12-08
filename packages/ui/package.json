@@ -55,18 +55,18 @@
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/postcss": "^4.3.5",
     "@tauri-apps/api": "^2.12.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@zubridge/electron": "workspace:*",
     "@zubridge/types": "workspace:*",
-    "autoprefixer": "^10.7.0",
-    "postcss": "^8.5.33",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
     "react": "^19.3.1",
     "shx": "^0.4.0",
     "tailwindcss": "^4.3.5",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "^5.9.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "@zubridge/utils": "workspace:*",
