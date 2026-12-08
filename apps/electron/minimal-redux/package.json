@@ -19,7 +19,7 @@
     "clean:logs": "pnpx shx rm -rf ./wdio-logs-*"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "^2.15.0",
+    "@reduxjs/toolkit": "^2.16.0",
     "@zubridge/electron": "workspace:*",
     "clsx": "^2.1.1",
     "react": "^19.3.1",
@@ -44,7 +44,7 @@
     "@zubridge/types": "workspace:*",
     "autoprefixer": "^10.7.0",
     "cross-env": "^10.1.0",
-    "electron": "45.4.1",
+    "electron": "45.6.1",
     "electron-builder": "^26.18.0",
     "electron-vite": "6.0.0",
     "is-ci": "^4.1.0",
