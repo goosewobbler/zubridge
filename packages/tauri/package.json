@@ -78,6 +78,6 @@
   "dependencies": {
     "@zubridge/types": "workspace:*",
     "@zubridge/utils": "workspace:*",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   }
 }

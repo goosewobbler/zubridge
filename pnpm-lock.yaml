@@ -234,8 +234,8 @@ importers:
   apps/electron/e2e:
     dependencies:
       '@reduxjs/toolkit':
-        specifier: ^2.15.0
-        version: 2.15.0(@types/react@19.3.0)(react@19.3.1)
+        specifier: ^2.17.0
+        version: 2.17.0(@types/react@19.3.0)(react@19.3.1)
       '@zubridge/apps-shared':
         specifier: workspace:*
         version: link:../../../packages/apps-shared
@@ -261,8 +261,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -284,7 +284,7 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@zubridge/types':
         specifier: workspace:*
         version: link:../../../packages/types
@@ -295,8 +295,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -334,8 +334,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -360,16 +360,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
@@ -386,8 +386,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@8.1.1)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@8.1.1)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@8.1.1)
@@ -437,8 +437,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -463,16 +463,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -489,8 +489,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -525,8 +525,8 @@ importers:
   apps/electron/minimal-redux:
     dependencies:
       '@reduxjs/toolkit':
-        specifier: ^2.15.0
-        version: 2.15.0(@types/react@19.3.0)(react@19.3.1)
+        specifier: ^2.17.0
+        version: 2.17.0(@types/react@19.3.0)(react@19.3.1)
       '@zubridge/electron':
         specifier: workspace:*
         version: link:../../../packages/electron
@@ -546,8 +546,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -572,16 +572,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -598,8 +598,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -649,8 +649,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -675,16 +675,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -701,8 +701,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -752,8 +752,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -778,16 +778,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -804,8 +804,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -855,8 +855,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -881,16 +881,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -907,8 +907,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -949,8 +949,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       immer:
-        specifier: ^11.2.10
-        version: 11.2.10
+        specifier: ^11.2.26
+        version: 11.2.26
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -961,8 +961,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -987,16 +987,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -1013,8 +1013,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -1064,8 +1064,8 @@ importers:
         specifier: ^0.28.0
         version: 0.28.0
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -1090,16 +1090,16 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -1116,8 +1116,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
       electron-builder:
         specifier: ^26.18.0
         version: 26.18.0(dmg-builder@26.18.0)(electron-builder-squirrel-windows@26.18.0)(supports-color@10.2.2)
@@ -1170,8 +1170,8 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tauri-apps/cli':
         specifier: ^1.6.3
@@ -1248,13 +1248,13 @@ importers:
         version: 6.3.0(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@wdio/cli':
         specifier: 10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/globals':
         specifier: 10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: 10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: 10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -1263,10 +1263,10 @@ importers:
         version: 10.2.0
       '@wdio/tauri-plugin':
         specifier: next
-        version: 2.0.0-next.0(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+        version: 2.0.0-next.1(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/tauri-service':
         specifier: next
-        version: 2.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+        version: 2.0.0-next.5(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@zubridge/types':
         specifier: workspace:*
         version: link:../../../packages/types
@@ -1289,8 +1289,8 @@ importers:
         specifier: ^10.1.0
         version: 10.1.0
       electron:
-        specifier: 45.4.1
-        version: 45.4.1(supports-color@10.2.2)
+        specifier: 45.8.2
+        version: 45.8.2(supports-color@10.2.2)
     devDependencies:
       '@types/mocha':
         specifier: ^10.0.10
@@ -1303,16 +1303,16 @@ importers:
         version: 8.18.2
       '@wdio/cli':
         specifier: ^10.2.0
-        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+        version: 10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/electron-service':
         specifier: next
-        version: 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/globals':
         specifier: ^10.2.0
         version: 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/local-runner':
         specifier: ^10.2.0
-        version: 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+        version: 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/mocha-framework':
         specifier: ^10.2.0
         version: 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -1348,7 +1348,7 @@ importers:
         version: link:../utils
       zustand:
         specifier: ^4.3.0
-        version: 4.5.7(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)
+        version: 4.5.7(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)
     devDependencies:
       typescript:
         specifier: ^5.9.3
@@ -1357,14 +1357,14 @@ importers:
   packages/electron:
     dependencies:
       '@oxc-project/runtime':
-        specifier: ^0.159.0
-        version: 0.159.0
+        specifier: ^0.164.0
+        version: 0.164.0
       dequal:
         specifier: ^2.0.3
         version: 2.0.3
       electron:
         specifier: '>=17'
-        version: 45.4.1(supports-color@10.2.2)
+        version: 45.8.2(supports-color@10.2.2)
       uuid:
         specifier: ^14.0.3
         version: 14.0.3
@@ -1400,8 +1400,8 @@ importers:
         specifier: workspace:*
         version: link:../utils
       immer:
-        specifier: ^11.2.10
-        version: 11.2.10
+        specifier: ^11.2.26
+        version: 11.2.26
       jsdom:
         specifier: ^31.0.1
         version: 31.0.1(@noble/hashes@1.8.0)
@@ -1439,8 +1439,8 @@ importers:
         specifier: ^5.1.1
         version: 5.1.1(@opentelemetry/api@1.10.0)(@types/node@24.19.2)(@vitest/coverage-v8@5.1.1)(jsdom@31.0.1(@noble/hashes@1.8.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
 
   packages/tauri:
     dependencies:
@@ -1451,8 +1451,8 @@ importers:
         specifier: workspace:*
         version: link:../utils
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
     devDependencies:
       '@tauri-apps/api':
         specifier: ^2.12.5
@@ -1495,7 +1495,7 @@ importers:
     dependencies:
       electron:
         specifier: '>=17'
-        version: 45.4.1(supports-color@10.2.2)
+        version: 45.8.2(supports-color@10.2.2)
     devDependencies:
       shx:
         specifier: ^0.4.0
@@ -1507,8 +1507,8 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
       zustand:
-        specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
+        specifier: ^5.1.1
+        version: 5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1))
 
   packages/ui:
     dependencies:
@@ -2303,8 +2303,8 @@ packages:
     resolution: {integrity: sha512-lMkyes8iHrG+mk6WH7X70MdCLI2RS0FwNBY1PyQ8UemaijE2m5mv5A0Niy3HtbYTFrgkUEQjFMXmSAk2hQDuPQ==}
     engines: {node: '>=8.0.0'}
 
-  '@oxc-project/runtime@0.159.0':
-    resolution: {integrity: sha512-z+wJlHpqB2rsnQ5PbQlWKC7lYISlHrniQ3N5JF4LGaa+kOopx5u5DMT2P7pN12fsXFg1gVcoLdRXPRyIS61OKQ==}
+  '@oxc-project/runtime@0.164.0':
+    resolution: {integrity: sha512-tbXwS2+SZ2Wo/TQYjUyP9ZBvudqIWxZikCb6cn6hZuv0PsohESH9OiUE/OwnnRc25ldMvPlfzb1JpfMcazZ9PA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@oxc-project/types@0.156.0':
@@ -2429,8 +2429,8 @@ packages:
   '@quansync/fs@1.1.0':
     resolution: {integrity: sha512-qAPG/t3HqML1TlN7sY/pTbEjzFVAKsMjNNMGheyDosro+kT4iw2KCUoHcVdmliwWjorm4elZbgNQyU2eD97eDg==}
 
-  '@reduxjs/toolkit@2.15.0':
-    resolution: {integrity: sha512-tHrFdR/AAbhhnL0/D3Abu60mAeyRqMAaq3pMeIKWRFWpzZek9LbGKk9J2U+Cl43FixzEDaYKk3zUoK7sFl98FA==}
+  '@reduxjs/toolkit@2.17.0':
+    resolution: {integrity: sha512-PWbbzfO/n9O0Jjj0OYT9+T9ICQ2tRoKFOV4kxBBYsvmbeiSLeFGcoJSPzZ6SEhoBcSKmZkXyaMpDZm4oKb7g3w==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.9.0 || ^17.0.0 || ^18 || ^19
@@ -3355,17 +3355,14 @@ packages:
     resolution: {integrity: sha512-/cfaIAXBOdTIuQJNxAspjCso7WH+5ULh2dMByreF7L1lrfrN18ce7d5jvONmCttJuR+PBt1TkkFBP2nDP9cDgg==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/electron-service@11.0.0-next.0':
-    resolution: {integrity: sha512-dYtev9LcH0vwnlgCxb4gpFgJ6lNnkQDpR+5H8+tHsmqn5PYANyNySQxnHxBxF0OHes1LUC2+xFSXhI/H/W+OnQ==}
+  '@wdio/electron-service@11.0.0-next.4':
+    resolution: {integrity: sha512-InJ/EPkSLvdqvwuC8Ko55IoITlibzkBtNUeB/O+7J3073Wy/xhiSX774Xw3Or0yQ3rytKRBqCxI/oMaRuA64Tw==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
     peerDependencies:
-      '@wdio/globals': ^9.33.0 || ^10.2.0
       '@wdio/types': ^9.33.0 || ^10.2.0
       electron: '*'
       webdriverio: ^9.33.0 || ^10.2.0
     peerDependenciesMeta:
-      '@wdio/globals':
-        optional: true
       '@wdio/types':
         optional: true
       electron:
@@ -3392,20 +3389,28 @@ packages:
     resolution: {integrity: sha512-ZuA1VRKudRA3T7losHmJg36w5KudHsVWXruJn7zMVCvstMBTs4e4CV77nuwR5kR3bx21/BNmxf0yXFVC7wf7Ng==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/native-cdp-bridge@2.0.0-next.0':
-    resolution: {integrity: sha512-vHyfKm2guRepPpuJ13TaSXtm0R0QJWTGRF0+S0pPDaWs4sW5hvWwVbyZqnTasoIIh7qe+Qjb3FUn6BaCAZAp6g==}
+  '@wdio/native-cdp-bridge@2.0.0-next.1':
+    resolution: {integrity: sha512-35FscB8CJ6quD0NYhIqWPhFG1FR6WzJjlxfujkURceQDOjMSbgewhZSTcOK9d841yKdqe66fRsVu1lNoClcVeg==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/native-core@2.0.0-next.0':
-    resolution: {integrity: sha512-jMvospWFUtiiSoFTFaDGFnIOxbY0fXh2Ed6goyjYG0Va947kHrUmcmWSXrvjpLMpYwxLBFECuwSEgmJ//df6FQ==}
+  '@wdio/native-core@2.0.0-next.1':
+    resolution: {integrity: sha512-5OaEAzyW2ZsOSXH5+3VGovFVRre/WTYI8I4gveXUuBhHhCi6l4lmFwEI5oO3WdWaocvDOr2wupFlFGsPsnL0VA==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/native-spy@2.0.0-next.0':
-    resolution: {integrity: sha512-Kf6GZm+IbmKWQKWAkWUk4YQbsRLhTi6mxGwszBLI8shCjck57dIs9vCriYEngRjU/sC1YB3WdFKdXAC3+CA01g==}
+  '@wdio/native-spy@2.0.0-next.1':
+    resolution: {integrity: sha512-WsphTlj4ffOQS2Ub7Km+USDy5OCHYpmR/UoHyZJOfAiXFw7zrEEX2W7ZYrcYHnOnD2FaXh4OiBmucSvUCSaAog==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/native-types@3.0.0-next.0':
-    resolution: {integrity: sha512-gw97OWYwq2x4hLIcNAEg2YzpOjqTuXyDNEdm0dbVvww8Xa6A1vYWXnvPlH2xVO+ftBV6Cyk7qwhfC965Cmdh8A==}
+  '@wdio/native-spy@2.0.0-next.2':
+    resolution: {integrity: sha512-vbpk3/o+f65No2YCpTink8OqIHcjkdMsu/SzME0Hc9n/IF3tKU4HZpVFUFSksl5e8Wrx/tG5mN3jpeTg1U9m3A==}
+    engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
+
+  '@wdio/native-spy@2.0.0-next.3':
+    resolution: {integrity: sha512-KoaJFDZD/0c0nAXiSlNk8v2PeNoOhmPeL+hh1szlPLvBwBPFLtyGQTr2uFAVoHRFyvuSaLN20cLS5vsQzAhVdg==}
+    engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
+
+  '@wdio/native-types@3.0.0-next.1':
+    resolution: {integrity: sha512-nA/2fGSb2R26iief4AVPOQAfQMjowCNUJER9jPvvIvgwBFx5L8PU7AngVmQFcAllWNTdpOqo+R9gXIhU8LPn8A==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
     peerDependencies:
       '@wdio/types': ^9.33.0 || ^10.2.0
@@ -3416,8 +3421,47 @@ packages:
       webdriverio:
         optional: true
 
-  '@wdio/native-utils@3.0.0-next.0':
-    resolution: {integrity: sha512-glETSkQeKVFYPty1tGnClzGstif67ckhzh3YPqCxPEOyQIyk4/4qYgRZkBZ0eKiBq+6oR0st8rKh8N7IER+cdA==}
+  '@wdio/native-types@3.0.0-next.2':
+    resolution: {integrity: sha512-0NUAUqVWFoS44obylGNi5LqPcf9JRHCyFnJ+fK1Ri55IXYqPEidCavAp4R4/0clCnSzNr/9AKwHOVMDrDhjkNQ==}
+    engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
+    peerDependencies:
+      '@wdio/types': ^9.33.0 || ^10.2.0
+      webdriverio: ^9.33.0 || ^10.2.0
+    peerDependenciesMeta:
+      '@wdio/types':
+        optional: true
+      webdriverio:
+        optional: true
+
+  '@wdio/native-types@3.0.0-next.3':
+    resolution: {integrity: sha512-SpIeAYkOOoRak86VobJ9SXQTBHHdw/sOdiqUuru/cRQUZO3pQfJX3PG7hszfy6pTqFaeR7C5oaMbMQ2xFoxKHg==}
+    engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
+    peerDependencies:
+      '@wdio/types': ^9.33.0 || ^10.2.0
+      webdriverio: ^9.33.0 || ^10.2.0
+    peerDependenciesMeta:
+      '@wdio/types':
+        optional: true
+      webdriverio:
+        optional: true
+
+  '@wdio/native-utils@3.0.0-next.1':
+    resolution: {integrity: sha512-k1i+U0xPHpt/GzDlh4RutvDDC6XES5Q8lUEj66trrNbrznWf9jfcjL5B+ahz4307n/jfkWFPpSvLel+5/lux2Q==}
+    engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
+    peerDependencies:
+      '@wdio/logger': ^9.33.0 || ^10.2.0
+      tsx: ^4.22.4
+      webdriverio: ^9.33.0 || ^10.2.0
+    peerDependenciesMeta:
+      '@wdio/logger':
+        optional: true
+      tsx:
+        optional: true
+      webdriverio:
+        optional: true
+
+  '@wdio/native-utils@3.0.0-next.2':
+    resolution: {integrity: sha512-bzW1/LFx6Yvm3nvUccl0xNmFaIOgRLtWx/RgWrPLMf1QmzhXpqZqyMZgyHMbGjji0ubA9Tj7Feb19vZmW5oY/w==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
     peerDependencies:
       '@wdio/logger': ^9.33.0 || ^10.2.0
@@ -3483,22 +3527,19 @@ packages:
     resolution: {integrity: sha512-RCuGXCJae/GM2ml2mB5M4yx56/nvjAvzN8cfMCF9zQnSearBOQ52fQ8qo+NSLJ/RJkjfhkTeC97CSUDrlBKo1A==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
 
-  '@wdio/tauri-plugin@2.0.0-next.0':
-    resolution: {integrity: sha512-hLS9P+Jm99mSYu+Y3mXtP+YKwzuUqaDhhH4bVyfyizQWUWscwbft/L6zIHQgEMLPZq7N7UaVA1AmqbLU/xzCUw==}
+  '@wdio/tauri-plugin@2.0.0-next.1':
+    resolution: {integrity: sha512-fAMU8rzp/XWERqQI9Kwod2fXi44NhW5ldog/zipyvDQxkJJG8dj+m+/6lJ/lSXAteujF+24gcMOwVKQbS2v/iA==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
     peerDependencies:
       '@tauri-apps/api': ^2.10.0
 
-  '@wdio/tauri-service@2.0.0-next.0':
-    resolution: {integrity: sha512-iH/lY9ngVJExD8U3epJjtNDx4qPTJHM9PtvYDgddvAZjHiaEkW186avgltKC7TvLWczpSCCGOau3uBehGHrpXA==}
+  '@wdio/tauri-service@2.0.0-next.5':
+    resolution: {integrity: sha512-yiV5Hu4xhLuzTB9L7JN+Zwqv3nkVRJ6L7SQs6mP/aPAWKIROD2MzGM/s3sczZrPzjQY+thw+H+hm9kadiY9UFw==}
     engines: {node: '>=22.23.4 <23 || >=24.22.1 <25 || >=26.12.1'}
     peerDependencies:
-      '@wdio/globals': ^9.33.0 || ^10.2.0
       '@wdio/types': ^9.33.0 || ^10.2.0
       webdriverio: ^9.33.0 || ^10.2.0
     peerDependenciesMeta:
-      '@wdio/globals':
-        optional: true
       '@wdio/types':
         optional: true
       webdriverio:
@@ -4142,6 +4183,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4189,6 +4231,9 @@ packages:
   electron-to-chromium@1.5.492:
     resolution: {integrity: sha512-4uMs7omhajKiud0GqALLTazS/zyvHLTLmDWVTR+e6BnyJo5bSNrph/JoRWEFJJmY75ct9hCiSGsbFF9fLe5gDw==}
 
+  electron-to-chromium@1.5.515:
+    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
+
   electron-vite@6.0.0:
     resolution: {integrity: sha512-zafg2uizgll7jdx0BNDkkzO/SowsUBsiHqYN3v9Ieq7XPDHreRGZ4G9IRY/+RslgBktpLOjLM4jlP+IVpV0BGw==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -4204,8 +4249,8 @@ packages:
     resolution: {integrity: sha512-bO3y10YikuUwUuDUQRM4KfwNkKhnpVO7IPdbsrejwN9/AABJzzTQ4GeHwyzNSrVO+tEH3/Np255a3sVZpZDjvg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.4.1:
-    resolution: {integrity: sha512-DjsJ/eQhovkjf1vYFFyh5GB8NMx+L5bdYaonvGOlWselg3DQ0fwIF0N/+2hrPsoS4whmmNswh21ym/8dgt1y5Q==}
+  electron@45.8.2:
+    resolution: {integrity: sha512-m8Nk0X0bvjDBzMiFaOAW55ZuL/Bd8E76RpWfKCLDnQSNck+pVjAVybLfSAd5ju6boPpZsetOKpTs/7/RND9mTQ==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -4351,8 +4396,8 @@ packages:
   exponential-backoff@3.1.3:
     resolution: {integrity: sha512-ZgEeZXj30q+I0EN+CbSSpIyPaJ5HVQD18Z1m+u1FXbAeT94mr1zw50q4q6jiiC447Nl/YTcIYSAftiGqetwXCA==}
 
-  fast-copy@4.3.3:
-    resolution: {integrity: sha512-U3A5d4cBrc7fpZ2Sbz46FbFl+VdnCBAwRQaIR7IFWsyvndISF5CGjTbhiawGoMv7Ob8slBY1nT8XT3bWRFErzA==}
+  fast-copy@4.3.6:
+    resolution: {integrity: sha512-UDQSUJ1QUNrRawylqk5DRqWXl32Qb+ZtyWbbefQBTrIeX3MoqPkxEFEyfHu24+dCof2BOYJBdYCRywwHqx2/sg==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -4655,8 +4700,8 @@ packages:
   immediate@3.0.6:
     resolution: {integrity: sha512-XXOFtyqDjNDAQxVfYxuF7g9Il/IbWmmlQg2MYKOH8ExIT1qg6xc4zyS3HaEEATgs1btfzxq15ciUiY7gjSXRGQ==}
 
-  immer@11.2.10:
-    resolution: {integrity: sha512-pzANBj+0A9u+prdhBJ14DVi44vCvVUQzBa8DKt6I0AMCokPHtt722BK9IX5bFC70xUSU9TnzLRIJLTGqIzjEFw==}
+  immer@11.2.26:
+    resolution: {integrity: sha512-NHZ1azJ8XTJY0eShnZuSFlvWY+jwtmpx1J69sXHssT9Fl9teTT1en/Majtd/2Ya6JlQwdlwBgKXECybMjgPdqw==}
 
   import-meta-resolve@4.2.0:
     resolution: {integrity: sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==}
@@ -5540,8 +5585,8 @@ packages:
     resolution: {integrity: sha512-vHjcY2MlAITJhC0eRD/Vv8Vlgmu9Sd3LX9zZvtGzU5ZImdTN3+d6e/4mnTyV8vEbyf1sgNIrWxhWlrys52OkEA==}
     engines: {node: '>=12', npm: '>=6'}
 
-  reselect@5.3.0:
-    resolution: {integrity: sha512-XGoLeRAVzUTcJ1qkxPQhDJyIZ5d6zzZD9nT7AEZOaaU9UbWclhycElmhO+VD5bFeLuzhPBaOV2oXC8uG35ZSpg==}
+  reselect@5.4.0:
+    resolution: {integrity: sha512-ctMQkknXkJENJBshtyFPQ649/icfW2AwdPI5yKPUaRXeCgjm0a+TSfVv+KCin5BrvMp6j58VCnfU4gDXiFEQEQ==}
 
   resolve-alpn@1.2.1:
     resolution: {integrity: sha512-0a1F4l73/ZFZOakJnQ3FvkJ2+gSTQWz/r2KE5OdDY0TxPm5h4GkqkWWfM47T7HsbnOtcJVEF4epCVy6u7Q3K+g==}
@@ -6340,6 +6385,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   xml-name-validator@5.0.0:
     resolution: {integrity: sha512-EvGK8EJ3DhaHfbRlETOWAS5pO9MZITeauHKJyb8wyajUfQUenkIg2MvLDTZ4T/TgIcm3HU0TFBgWWboAZ30UHg==}
     engines: {node: '>=18'}
@@ -6432,8 +6489,8 @@ packages:
       react:
         optional: true
 
-  zustand@5.1.0:
-    resolution: {integrity: sha512-ciJZlP48M1PTQbVQq81CGVFxHTLpZNrFjKqwjtCU34AWuXTZT/jrF3p9+fI84Cf1eSCMLapxqBy/SNTfwOBuqA==}
+  zustand@5.1.1:
+    resolution: {integrity: sha512-gFaQOZA92bF7cdh3zdiL66Xu3tXPqiSTzCmQBUYqGwwOaEUX+khKyJfY4mSauIOuZ2fJ7f02roWTGBFwa5a0cg==}
     engines: {node: '>=12.20.0'}
     peerDependencies:
       '@types/react': '>=18.0.0'
@@ -7268,7 +7325,7 @@ snapshots:
 
   '@opentelemetry/api@1.10.0': {}
 
-  '@oxc-project/runtime@0.159.0': {}
+  '@oxc-project/runtime@0.164.0': {}
 
   '@oxc-project/types@0.156.0': {}
 
@@ -7367,14 +7424,14 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  '@reduxjs/toolkit@2.15.0(@types/react@19.3.0)(react@19.3.1)':
+  '@reduxjs/toolkit@2.17.0(@types/react@19.3.0)(react@19.3.1)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@standard-schema/utils': 0.3.0
-      immer: 11.2.10
+      immer: 11.2.26
       redux: 5.0.1
       redux-thunk: 3.1.0(redux@5.0.1)
-      reselect: 5.3.0
+      reselect: 5.4.0
     optionalDependencies:
       '@types/react': 19.3.0
       react: 19.3.1
@@ -8081,14 +8138,14 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@wdio/cli@10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)':
+  '@wdio/cli@10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)':
     dependencies:
       '@vitest/snapshot': 5.1.1
       '@wdio/config': 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/logger': 10.2.0
       '@wdio/protocols': 10.2.0
-      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       '@wdio/utils': 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
       async-exit-hook: 2.0.1
@@ -8122,14 +8179,14 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  '@wdio/cli@10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)':
+  '@wdio/cli@10.2.0(@types/node@24.19.2)(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(bare-buffer@3.7.3)(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)':
     dependencies:
       '@vitest/snapshot': 5.1.1
       '@wdio/config': 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
       '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       '@wdio/logger': 10.2.0
       '@wdio/protocols': 10.2.0
-      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       '@wdio/utils': 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
       async-exit-hook: 2.0.1
@@ -8202,28 +8259,28 @@ snapshots:
       '@wdio/types': 10.2.0
       chalk: 6.0.1
 
-  '@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@babel/parser': 8.1.3
       '@electron/fuses': 2.1.3
-      '@wdio/native-cdp-bridge': 2.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-core': 2.0.0-next.0(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-types': 3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-cdp-bridge': 2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-core': 2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-spy': 2.0.0-next.3
+      '@wdio/native-types': 3.0.0-next.3(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.2(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       compare-versions: 6.1.1
       debug: 4.4.3(supports-color@10.2.2)
       deepmerge-ts: 8.0.2
-      electron-to-chromium: 1.5.492
-      fast-copy: 4.3.3
+      electron-to-chromium: 1.5.515
+      fast-copy: 4.3.6
       find-versions: 6.0.0
       get-port: 7.2.0
       puppeteer-core: 25.18.1(yauzl@2.10.0)
       recast: 0.24.3
       yaml: 2.9.1
     optionalDependencies:
-      '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/types': 10.2.0
-      electron: 45.4.1(supports-color@10.2.2)
+      electron: 45.8.2(supports-color@10.2.2)
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
     transitivePeerDependencies:
       - '@wdio/logger'
@@ -8234,28 +8291,28 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  '@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@babel/parser': 8.1.3
       '@electron/fuses': 2.1.3
-      '@wdio/native-cdp-bridge': 2.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
-      '@wdio/native-core': 2.0.0-next.0(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
-      '@wdio/native-types': 3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-cdp-bridge': 2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-core': 2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-spy': 2.0.0-next.3
+      '@wdio/native-types': 3.0.0-next.3(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.2(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       compare-versions: 6.1.1
       debug: 4.4.3(supports-color@8.1.1)
       deepmerge-ts: 8.0.2
-      electron-to-chromium: 1.5.492
-      fast-copy: 4.3.3
+      electron-to-chromium: 1.5.515
+      fast-copy: 4.3.6
       find-versions: 6.0.0
       get-port: 7.2.0
       puppeteer-core: 25.18.1(yauzl@2.10.0)
       recast: 0.24.3
       yaml: 2.9.1
     optionalDependencies:
-      '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       '@wdio/types': 10.2.0
-      electron: 45.4.1(supports-color@8.1.1)
+      electron: 45.8.2(supports-color@8.1.1)
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
     transitivePeerDependencies:
       - '@wdio/logger'
@@ -8276,14 +8333,14 @@ snapshots:
       expect-webdriverio: 8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
 
-  '@wdio/local-runner@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/local-runner@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@types/split2': 4.2.3
       '@wdio/display-server': 10.2.0
       '@wdio/logger': 10.2.0
       '@wdio/repl': 10.2.0
-      '@wdio/runner': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/runner': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       exit-hook: 5.1.0
       expect-webdriverio: 8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
@@ -8302,14 +8359,14 @@ snapshots:
       - webdriverio
       - yauzl
 
-  '@wdio/local-runner@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/local-runner@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@types/split2': 4.2.3
       '@wdio/display-server': 10.2.0
       '@wdio/logger': 10.2.0
       '@wdio/repl': 10.2.0
-      '@wdio/runner': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/runner': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       exit-hook: 5.1.0
       expect-webdriverio: 8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
@@ -8362,36 +8419,38 @@ snapshots:
       - supports-color
       - yauzl
 
-  '@wdio/native-cdp-bridge@2.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/native-cdp-bridge@2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
     dependencies:
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       wait-port: 1.1.0(supports-color@10.2.2)
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@wdio/logger'
+      - '@wdio/types'
       - bufferutil
       - supports-color
       - tsx
       - utf-8-validate
       - webdriverio
 
-  '@wdio/native-cdp-bridge@2.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+  '@wdio/native-cdp-bridge@2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
     dependencies:
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       wait-port: 1.1.0(supports-color@8.1.1)
-      ws: 8.23.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - '@wdio/logger'
+      - '@wdio/types'
       - bufferutil
       - supports-color
       - tsx
       - utf-8-validate
       - webdriverio
 
-  '@wdio/native-core@2.0.0-next.0(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/native-core@2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
     dependencies:
-      '@wdio/native-types': 3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-types': 3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       debug: 4.4.3(supports-color@10.2.2)
       get-port: 7.2.0
       tslib: 2.9.1
@@ -8402,10 +8461,10 @@ snapshots:
       - tsx
       - webdriverio
 
-  '@wdio/native-core@2.0.0-next.0(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+  '@wdio/native-core@2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
     dependencies:
-      '@wdio/native-types': 3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-types': 3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       debug: 4.4.3(supports-color@8.1.1)
       get-port: 7.2.0
       tslib: 2.9.1
@@ -8416,20 +8475,57 @@ snapshots:
       - tsx
       - webdriverio
 
-  '@wdio/native-spy@2.0.0-next.0': {}
+  '@wdio/native-spy@2.0.0-next.1': {}
 
-  '@wdio/native-types@3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/native-spy@2.0.0-next.2': {}
+
+  '@wdio/native-spy@2.0.0-next.3': {}
+
+  '@wdio/native-types@3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-spy': 2.0.0-next.1
     optionalDependencies:
       '@wdio/types': 10.2.0
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
 
-  '@wdio/native-types@3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+  '@wdio/native-types@3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-spy': 2.0.0-next.1
     optionalDependencies:
       '@wdio/types': 10.2.0
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
 
-  '@wdio/native-utils@3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/native-types@3.0.0-next.2(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
     dependencies:
+      '@wdio/native-spy': 2.0.0-next.2
+    optionalDependencies:
+      '@wdio/types': 10.2.0
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+
+  '@wdio/native-types@3.0.0-next.2(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-spy': 2.0.0-next.2
+    optionalDependencies:
+      '@wdio/types': 10.2.0
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
+
+  '@wdio/native-types@3.0.0-next.3(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-spy': 2.0.0-next.3
+    optionalDependencies:
+      '@wdio/types': 10.2.0
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+
+  '@wdio/native-types@3.0.0-next.3(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-spy': 2.0.0-next.3
+    optionalDependencies:
+      '@wdio/types': 10.2.0
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
+
+  '@wdio/native-utils@3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-types': 3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       debug: 4.4.3(supports-color@10.2.2)
       esbuild: 0.28.2
       find-up-simple: 1.0.1
@@ -8441,10 +8537,12 @@ snapshots:
       tsx: 4.23.15
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
     transitivePeerDependencies:
+      - '@wdio/types'
       - supports-color
 
-  '@wdio/native-utils@3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+  '@wdio/native-utils@3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
     dependencies:
+      '@wdio/native-types': 3.0.0-next.1(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       debug: 4.4.3(supports-color@8.1.1)
       esbuild: 0.28.2
       find-up-simple: 1.0.1
@@ -8456,6 +8554,41 @@ snapshots:
       tsx: 4.23.15
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
     transitivePeerDependencies:
+      - '@wdio/types'
+      - supports-color
+
+  '@wdio/native-utils@3.0.0-next.2(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-types': 3.0.0-next.2(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      debug: 4.4.3(supports-color@10.2.2)
+      esbuild: 0.28.2
+      find-up-simple: 1.0.1
+      json5: 2.2.3
+      smol-toml: 1.9.1
+      yaml: 2.9.1
+    optionalDependencies:
+      '@wdio/logger': 10.2.0
+      tsx: 4.23.15
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
+    transitivePeerDependencies:
+      - '@wdio/types'
+      - supports-color
+
+  '@wdio/native-utils@3.0.0-next.2(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))':
+    dependencies:
+      '@wdio/native-types': 3.0.0-next.2(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
+      debug: 4.4.3(supports-color@8.1.1)
+      esbuild: 0.28.2
+      find-up-simple: 1.0.1
+      json5: 2.2.3
+      smol-toml: 1.9.1
+      yaml: 2.9.1
+    optionalDependencies:
+      '@wdio/logger': 10.2.0
+      tsx: 4.23.15
+      webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
+    transitivePeerDependencies:
+      - '@wdio/types'
       - supports-color
 
   '@wdio/protocols@10.2.0': {}
@@ -8471,14 +8604,14 @@ snapshots:
       diff: 9.0.0
       object-inspect: 1.14.0
 
-  '@wdio/runner@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/runner@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@wdio/config': 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
       '@wdio/dot-reporter': 10.2.0
       '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/logger': 10.2.0
-      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       '@wdio/utils': 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
       deepmerge-ts: 8.0.2
@@ -8497,14 +8630,14 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  '@wdio/runner@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/runner@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@wdio/config': 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
       '@wdio/dot-reporter': 10.2.0
       '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       '@wdio/logger': 10.2.0
-      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/session': 10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       '@wdio/types': 10.2.0
       '@wdio/utils': 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
       deepmerge-ts: 8.0.2
@@ -8523,7 +8656,7 @@ snapshots:
       - utf-8-validate
       - yauzl
 
-  '@wdio/session@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/session@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@wdio/config': 10.2.0(supports-color@10.2.2)(yauzl@2.10.0)
@@ -8540,7 +8673,7 @@ snapshots:
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
       yargs: 18.2.0
     optionalDependencies:
-      '@wdio/electron-service': 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/electron-service': 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@10.2.2))(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))(yauzl@2.10.0)
       expect-webdriverio: 8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       tsx: 4.23.15
     transitivePeerDependencies:
@@ -8548,7 +8681,7 @@ snapshots:
       - supports-color
       - yauzl
 
-  '@wdio/session@10.2.0(@wdio/electron-service@11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
+  '@wdio/session@10.2.0(@wdio/electron-service@11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0))(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)':
     dependencies:
       '@types/node': 24.19.2
       '@wdio/config': 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
@@ -8565,7 +8698,7 @@ snapshots:
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)
       yargs: 18.2.0
     optionalDependencies:
-      '@wdio/electron-service': 11.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.4.1(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
+      '@wdio/electron-service': 11.0.0-next.4(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(electron@45.8.2(supports-color@8.1.1))(supports-color@8.1.1)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))(yauzl@2.10.0)
       expect-webdriverio: 8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@8.1.1)(yauzl@2.10.0))
       tsx: 4.23.15
     transitivePeerDependencies:
@@ -8599,28 +8732,28 @@ snapshots:
       easy-table: 1.2.0
       pretty-ms: 10.0.0
 
-  '@wdio/tauri-plugin@2.0.0-next.0(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/tauri-plugin@2.0.0-next.1(@tauri-apps/api@2.12.5)(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
     dependencies:
       '@tauri-apps/api': 2.12.5
-      '@wdio/native-spy': 2.0.0-next.0
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-spy': 2.0.0-next.1
+      '@wdio/native-utils': 3.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
     transitivePeerDependencies:
       - '@wdio/logger'
+      - '@wdio/types'
       - supports-color
       - tsx
       - webdriverio
 
-  '@wdio/tauri-service@2.0.0-next.0(@wdio/globals@10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
+  '@wdio/tauri-service@2.0.0-next.5(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))':
     dependencies:
-      '@wdio/native-core': 2.0.0-next.0(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-spy': 2.0.0-next.0
-      '@wdio/native-types': 3.0.0-next.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
-      '@wdio/native-utils': 3.0.0-next.0(@wdio/logger@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-core': 2.0.0-next.1(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-spy': 2.0.0-next.3
+      '@wdio/native-types': 3.0.0-next.3(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
+      '@wdio/native-utils': 3.0.0-next.2(@wdio/logger@10.2.0)(@wdio/types@10.2.0)(supports-color@10.2.2)(tsx@4.23.15)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       debug: 4.4.3(supports-color@10.2.2)
       get-port: 7.2.0
       tslib: 2.9.1
     optionalDependencies:
-      '@wdio/globals': 10.2.0(expect-webdriverio@8.1.0(@wdio/types@10.2.0)(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)))(webdriverio@10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0))
       '@wdio/types': 10.2.0
       webdriverio: 10.2.0(bare-buffer@3.7.3)(puppeteer-core@25.18.1(yauzl@2.10.0))(supports-color@10.2.2)(yauzl@2.10.0)
     transitivePeerDependencies:
@@ -9522,6 +9655,8 @@ snapshots:
 
   electron-to-chromium@1.5.492: {}
 
+  electron-to-chromium@1.5.515: {}
+
   electron-vite@6.0.0(supports-color@10.2.2)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@babel/core': 7.29.13(supports-color@10.2.2)
@@ -9570,7 +9705,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@45.4.1(supports-color@10.2.2):
+  electron@45.8.2(supports-color@10.2.2):
     dependencies:
       '@electron-internal/extract-zip': 1.0.8
       '@electron/get': 5.1.0(supports-color@10.2.2)
@@ -9578,7 +9713,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@45.4.1(supports-color@8.1.1):
+  electron@45.8.2(supports-color@8.1.1):
     dependencies:
       '@electron-internal/extract-zip': 1.0.8
       '@electron/get': 5.1.0(supports-color@8.1.1)
@@ -9762,7 +9897,7 @@ snapshots:
 
   exponential-backoff@3.1.3: {}
 
-  fast-copy@4.3.3: {}
+  fast-copy@4.3.6: {}
 
   fast-deep-equal@3.1.3: {}
 
@@ -10126,7 +10261,7 @@ snapshots:
 
   immediate@3.0.6: {}
 
-  immer@11.2.10: {}
+  immer@11.2.26: {}
 
   import-meta-resolve@4.2.0: {}
 
@@ -10943,7 +11078,7 @@ snapshots:
     dependencies:
       pe-library: 0.4.1
 
-  reselect@5.3.0: {}
+  reselect@5.4.0: {}
 
   resolve-alpn@1.2.1: {}
 
@@ -11797,6 +11932,8 @@ snapshots:
 
   ws@8.23.0: {}
 
+  ws@8.23.4: {}
+
   xml-name-validator@5.0.0: {}
 
   xmlbuilder@15.1.1: {}
@@ -11870,17 +12007,17 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zustand@4.5.7(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1):
+  zustand@4.5.7(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1):
     dependencies:
       use-sync-external-store: 1.6.0(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.3.0
-      immer: 11.2.10
+      immer: 11.2.26
       react: 19.3.1
 
-  zustand@5.1.0(@types/react@19.3.0)(immer@11.2.10)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1)):
+  zustand@5.1.1(@types/react@19.3.0)(immer@11.2.26)(react@19.3.1)(use-sync-external-store@1.6.0(react@19.3.1)):
     optionalDependencies:
       '@types/react': 19.3.0
-      immer: 11.2.10
+      immer: 11.2.26
       react: 19.3.1
       use-sync-external-store: 1.6.0(react@19.3.1)

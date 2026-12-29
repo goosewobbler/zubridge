@@ -20,7 +20,7 @@
     "@zubridge/utils": "workspace:*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^1.6.3",
